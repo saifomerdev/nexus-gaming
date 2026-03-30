@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS GAMING — Nexus Prime</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+  <canvas id="particle-canvas"></canvas>
+  <button id="scroll-top">↑</button>
+  <div id="lightbox"><button id="lightbox-close">✕</button><img id="lightbox-img" src="" alt="" /></div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="nav-logo"><span class="logo-icon"></span>NEX<span>US</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="games.html" class="active">Games</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="games.html" class="nav-cta">Play Now</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="min-height:35vh;padding:9rem 5% 4rem;">
+    <div style="position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1400&q=60') center/cover no-repeat;opacity:0.08;z-index:0;"></div>
+    <div class="page-hero-content">
+      <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem;" class="reveal">
+        <a href="games.html" style="color:var(--muted);font-size:0.85rem;text-decoration:none;font-family:var(--font-mono);">← Back to Games</a>
+      </div>
+      <span class="section-label reveal">// Game Details</span>
+      <h1 class="reveal reveal-delay-1"><span class="gradient-text">Nexus Prime</span></h1>
+    </div>
+  </section>
+
+  <!-- ══════════════════ GAME DETAIL SPLIT ══════════════════ -->
+  <section class="game-detail-section">
+    <div class="game-detail-layout">
+
+      <!-- LEFT: Gallery -->
+      <div class="game-detail-gallery reveal-left">
+        <div class="main-game-img" data-lightbox>
+          <img id="main-game-img" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900&q=80" alt="Nexus Prime Main" />
+        </div>
+        <div class="thumbnails">
+          <div class="thumb active" data-lightbox>
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=300&q=70" alt="Screenshot 1" />
+          </div>
+          <div class="thumb" data-lightbox>
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=300&q=70" alt="Screenshot 2" />
+          </div>
+          <div class="thumb" data-lightbox>
+            <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=300&q=70" alt="Screenshot 3" />
+          </div>
+          <div class="thumb" data-lightbox>
+            <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?w=300&q=70" alt="Screenshot 4" />
+          </div>
+        </div>
+        <!-- Full gallery lightbox trigger row -->
+        <div style="margin-top:1.5rem;display:flex;gap:0.8rem;flex-wrap:wrap;">
+          <span style="font-family:var(--font-mono);font-size:0.72rem;color:var(--muted);align-self:center;">SCREENSHOTS</span>
+          <button class="btn btn-outline" style="font-size:0.72rem;padding:0.5rem 1rem;" onclick="document.querySelectorAll('[data-lightbox]')[0].click()">🔍 View Gallery</button>
+        </div>
+      </div>
+
+      <!-- RIGHT: Info -->
+      <div class="game-detail-info reveal-right">
+        <div class="game-detail-meta">
+          <span class="meta-tag blue">Action RPG</span>
+          <span class="meta-tag purple">Open World</span>
+          <span class="meta-tag">Multiplayer</span>
+          <span class="meta-tag">PC / Console</span>
+        </div>
+
+        <h2 class="game-detail-title">Nexus Prime</h2>
+
+        <div class="rating-row">
+          <span class="stars">★★★★★</span>
+          <span class="rating-val">4.9</span>
+          <span class="rating-count">/ 5.0 &nbsp;(28,400 reviews)</span>
+        </div>
+
+        <p class="game-detail-desc">
+          Step into a shattered multiverse where civilizations wage war across fractured dimensions. As the last surviving Nexus Guardian, you must forge alliances, master forbidden sorcery, and uncover the truth behind the dimensional collapse before all realities are consumed by the Void.
+          <br /><br />
+          Featuring an unprecedented 200+ hours of narrative content, a fully dynamic open world, and genre-defining real-time combat — Nexus Prime is the definitive action RPG experience of this decade.
+        </p>
+
+        <ul class="features-list">
+          <li>200+ hour open-world narrative campaign</li>
+          <li>Dynamic weather and day/night cycle system</li>
+          <li>Co-op multiplayer for up to 4 players</li>
+          <li>100+ unique abilities & skill trees</li>
+          <li>Procedurally generated dungeon system</li>
+          <li>Ray-traced visuals at 4K / 120fps</li>
+          <li>Cross-save across all platforms</li>
+        </ul>
+
+        <div class="detail-btns">
+          <a href="#" class="btn btn-primary">▶ &nbsp;Play Now — Free</a>
+          <a href="#" class="btn btn-outline">⬇ Download</a>
+          <a href="#" class="btn btn-pink">+ Add to Library</a>
+        </div>
+
+        <!-- Specs -->
+        <div class="game-specs">
+          <div class="spec-row"><span class="spec-key">Developer</span><span class="spec-val">Nexus Studios</span></div>
+          <div class="spec-row"><span class="spec-key">Release Date</span><span class="spec-val">March 15, 2025</span></div>
+          <div class="spec-row"><span class="spec-key">Platform</span><span class="spec-val">PC, PS5, Xbox Series X</span></div>
+          <div class="spec-row"><span class="spec-key">Players Online</span><span class="spec-val" style="color:var(--neon-green);">⬤ 847,230 Active</span></div>
+          <div class="spec-row"><span class="spec-key">Age Rating</span><span class="spec-val">PEGI 18 / M</span></div>
+          <div class="spec-row"><span class="spec-key">File Size</span><span class="spec-val">82 GB</span></div>
+          <div class="spec-row"><span class="spec-key">Price</span><span class="spec-val" style="color:var(--neon-green);">Free to Play</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── RELATED GAMES ── -->
+    <div style="max-width:1280px;margin:6rem auto 0;" class="container">
+      <div class="section-header">
+        <span class="section-label reveal">// You May Also Like</span>
+        <h2 class="reveal reveal-delay-1">Similar <span class="gradient-text">Experiences</span></h2>
+      </div>
+      <div class="games-grid" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr));">
+        <article class="game-card reveal reveal-delay-1">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img"><img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=400&q=70" alt="Phantom Blade" loading="lazy" /></div>
+            <div class="game-card-body"><div class="game-genre">Action RPG</div><h3>Phantom Blade</h3></div>
+            <div class="game-card-footer"><span class="game-rating">★ 4.4</span><span class="game-tag tag-hot">🔥 HOT</span></div>
+          </a>
+        </article>
+        <article class="game-card reveal reveal-delay-2">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img"><img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=400&q=70" alt="Shadow Protocol" loading="lazy" /></div>
+            <div class="game-card-body"><div class="game-genre">Tactical Shooter</div><h3>Shadow Protocol</h3></div>
+            <div class="game-card-footer"><span class="game-rating">★ 4.7</span><span class="game-tag tag-new">✦ NEW</span></div>
+          </a>
+        </article>
+        <article class="game-card reveal reveal-delay-3">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img"><img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=400&q=70" alt="Void Ascendant" loading="lazy" /></div>
+            <div class="game-card-body"><div class="game-genre">Space Exploration</div><h3>Void Ascendant</h3></div>
+            <div class="game-card-footer"><span class="game-rating">★ 4.8</span><span class="game-tag tag-top">👑 TOP RATED</span></div>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid container">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="text-decoration:none;"><span class="logo-icon"></span>NEX<span>US</span></a>
+        <p>The universe's premier gaming platform.</p>
+        <div class="social-row" style="margin-top:1.5rem;"><a href="#" class="social-btn">𝕏</a><a href="#" class="social-btn">💬</a><a href="#" class="social-btn">▶</a></div>
+      </div>
+      <div class="footer-col"><h5>Games</h5><ul><li><a href="games.html">All Games</a></li><li><a href="games.html">New Releases</a></li></ul></div>
+      <div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About Us</a></li><li><a href="community.html">Community</a></li></ul></div>
+      <div class="footer-col"><h5>Support</h5><ul><li><a href="contact.html">Contact Us</a></li><li><a href="#">Help Center</a></li></ul></div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2025 Nexus Gaming Studios. All rights reserved.</p>
+      <p style="font-family:var(--font-mono);font-size:0.78rem;color:var(--muted);">v4.2.0 // SEASON IV</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

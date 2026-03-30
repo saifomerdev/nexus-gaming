@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS GAMING — Community & Esports</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+  <canvas id="particle-canvas"></canvas>
+  <button id="scroll-top">↑</button>
+  <div id="lightbox"><button id="lightbox-close">✕</button><img id="lightbox-img" src="" alt="" /></div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="nav-logo"><span class="logo-icon"></span>NEX<span>US</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="community.html" class="active">Community</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="games.html" class="nav-cta">Play Now</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <span class="section-label reveal">// Community & Esports</span>
+      <h1 class="reveal reveal-delay-1">Compete. <span class="gradient-text">Dominate.</span><br />Become Legend.</h1>
+      <p class="reveal reveal-delay-2">Join millions of players, form elite teams, and battle for glory in our global tournament circuit.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════ FEATURED TOURNAMENT ══════════════════ -->
+  <section class="section" style="background:var(--deep);">
+    <div class="container">
+      <div class="tournament-hero reveal">
+        <div class="tournament-info">
+          <div class="game-tag tag-hot" style="display:inline-block;margin-bottom:1rem;">🔴 LIVE NOW</div>
+          <h2>Nexus World Championship 2025</h2>
+          <p style="color:var(--muted);margin-top:0.5rem;margin-bottom:1.5rem;">
+            32 elite teams. 6 weeks of battle. One champion. Watch the biggest esports event in Nexus history unfold live.
+          </p>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+            <a href="#" class="btn btn-primary">▶ Watch Live</a>
+            <a href="#" class="btn btn-outline">Register Team</a>
+          </div>
+        </div>
+        <div class="prize-pool">
+          <div class="prize-label">// PRIZE POOL</div>
+          <div class="prize-amount">$2.5M</div>
+          <div style="font-size:0.78rem;color:var(--muted);margin-top:0.4rem;font-family:var(--font-mono);">32 TEAMS COMPETING</div>
+        </div>
+      </div>
+
+      <!-- Tournament Cards -->
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem;margin-top:2rem;">
+        <div class="team-esport-card reveal reveal-delay-1" style="background:var(--surface);">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1rem;">
+            <div>
+              <div class="game-tag tag-new" style="display:inline-block;margin-bottom:0.7rem;">✦ UPCOMING</div>
+              <h3 style="font-size:1rem;">Regional Qualifiers — APAC</h3>
+            </div>
+            <span style="font-family:var(--font-mono);font-size:0.72rem;color:var(--muted);">April 12</span>
+          </div>
+          <p style="font-size:0.85rem;color:var(--muted);margin-bottom:1rem;">128 teams compete for 8 World Championship slots. Best-of-three format.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-family:var(--font-display);color:var(--gold);font-size:0.9rem;">$250,000</span>
+            <a href="#" class="btn btn-outline" style="font-size:0.72rem;padding:0.4rem 1rem;">Register</a>
+          </div>
+        </div>
+
+        <div class="team-esport-card reveal reveal-delay-2" style="background:var(--surface);">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1rem;">
+            <div>
+              <div class="game-tag tag-top" style="display:inline-block;margin-bottom:0.7rem;">👑 FEATURED</div>
+              <h3 style="font-size:1rem;">Nexus Pro League — Season 4</h3>
+            </div>
+            <span style="font-family:var(--font-mono);font-size:0.72rem;color:var(--muted);">Ongoing</span>
+          </div>
+          <p style="font-size:0.85rem;color:var(--muted);margin-bottom:1rem;">The premier weekly league for the world's top 16 professional organizations.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-family:var(--font-display);color:var(--gold);font-size:0.9rem;">$100,000/wk</span>
+            <a href="#" class="btn btn-outline" style="font-size:0.72rem;padding:0.4rem 1rem;">Watch</a>
+          </div>
+        </div>
+
+        <div class="team-esport-card reveal reveal-delay-3" style="background:var(--surface);">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1rem;">
+            <div>
+              <div class="game-tag tag-hot" style="display:inline-block;margin-bottom:0.7rem;">🔥 OPEN</div>
+              <h3 style="font-size:1rem;">Community Open Cup</h3>
+            </div>
+            <span style="font-family:var(--font-mono);font-size:0.72rem;color:var(--muted);">April 20</span>
+          </div>
+          <p style="font-size:0.85rem;color:var(--muted);margin-bottom:1rem;">Open to all players. Form a squad and compete for glory in this community bracket.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-family:var(--font-display);color:var(--gold);font-size:0.9rem;">$10,000</span>
+            <a href="#" class="btn btn-primary" style="font-size:0.72rem;padding:0.4rem 1rem;">Join Free</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="neon-line"></div>
+
+  <!-- ══════════════════ TEAMS ══════════════════ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal">// Professional Teams</span>
+        <h2 class="section-title reveal reveal-delay-1">Elite <span class="gradient-text">Organizations</span></h2>
+        <p class="section-sub reveal reveal-delay-2">The world's top esports organizations competing in the Nexus Pro League.</p>
+      </div>
+
+      <div class="teams-grid">
+        <div class="team-esport-card reveal reveal-delay-1">
+          <div class="team-esport-logo">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=100&q=70" alt="Team Void" loading="lazy" />
+          </div>
+          <h3>Team Void</h3>
+          <div class="team-game">// Nexus Prime — Pro League</div>
+          <div class="team-stats">
+            <div class="t-stat"><span class="t-stat-val">34-8</span><span class="t-stat-key">W/L</span></div>
+            <div class="t-stat"><span class="t-stat-val" style="color:var(--neon-green);">#1</span><span class="t-stat-key">Rank</span></div>
+            <div class="t-stat"><span class="t-stat-val" style="color:var(--gold);">$1.2M</span><span class="t-stat-key">Earnings</span></div>
+          </div>
+        </div>
+
+        <div class="team-esport-card reveal reveal-delay-2">
+          <div class="team-esport-logo">
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=100&q=70" alt="Shadow Ops" loading="lazy" />
+          </div>
+          <h3>Shadow Ops</h3>
+          <div class="team-game">// Shadow Protocol — Pro</div>
+          <div class="team-stats">
+            <div class="t-stat"><span class="t-stat-val">29-13</span><span class="t-stat-key">W/L</span></div>
+            <div class="t-stat"><span class="t-stat-val" style="color:var(--blue);">#2</span><span class="t-stat-key">Rank</span></div>
+            <div class="t-stat"><span class="t-stat-val" style="color:var(--gold);">$870K</span><span class="t-stat-key">Earnings</span></div>
+          </div>
+        </div>
+
+        <div class="team-esport-card reveal reveal-delay-3">
+          <div class="team-esport-logo">
+            <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=100&q=70" alt="Stellar Force" loading="lazy" />
+          </div>
+          <h3>Stellar Force</h3>
+          <div class="team-game">// Void Ascendant — Pro</div>
+          <div class="team-stats">
+            <div class="t-stat"><span class="t-stat-val">27-15</span><span class="t-stat-key">W/L</span></div>
+            <div class="t-stat"><span class="t-stat-val" style="color:var(--purple);">#3</span><span class="t-stat-key">Rank</span></div>
+            <div class="t-stat"><span class="t-stat-val" style="color:var(--gold);">$640K</span><span class="t-stat-key">Earnings</span></div>
+          </div>
+        </div>
+
+        <div class="team-esport-card reveal reveal-delay-4">
+          <div class="team-esport-logo">
+            <img src="https://images.unsplash.com/photo-1616588589676-62b3bd4ff6d2?w=100&q=70" alt="Neon Drift" loading="lazy" />
+          </div>
+          <h3>Neon Drift</h3>
+          <div class="team-game">// Cyber Drift — Racing Pro</div>
+          <div class="team-stats">
+            <div class="t-stat"><span class="t-stat-val">22-20</span><span class="t-stat-key">W/L</span></div>
+            <div class="t-stat"><span class="t-stat-val" style="color:var(--pink);">#4</span><span class="t-stat-key">Rank</span></div>
+            <div class="t-stat"><span class="t-stat-val" style="color:var(--gold);">$410K</span><span class="t-stat-key">Earnings</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="neon-line"></div>
+
+  <!-- ══════════════════ LEADERBOARD ══════════════════ -->
+  <section class="section" style="background:var(--deep);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal">// Season IV Rankings</span>
+        <h2 class="section-title reveal reveal-delay-1">Global <span class="gradient-text">Leaderboard</span></h2>
+        <p class="section-sub reveal reveal-delay-2">The top competitive players across all Nexus titles — updated in real time.</p>
+      </div>
+
+      <div class="leaderboard reveal">
+        <div class="leaderboard-header">
+          <span>#</span>
+          <span>Player</span>
+          <span>Score</span>
+          <span>K/D</span>
+          <span>Wins</span>
+        </div>
+
+        <div class="leaderboard-row">
+          <div class="lb-rank gold">1</div>
+          <div class="lb-player">
+            <div class="lb-avatar"><img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=80&q=70" alt="Player" loading="lazy" /></div>
+            <div><div class="lb-name">PhantomX</div><div class="lb-handle">@phantom_x99</div></div>
+          </div>
+          <div class="lb-score">98,420</div>
+          <div class="lb-kd" style="color:var(--neon-green);">6.84</div>
+          <div class="lb-wins">847 W</div>
+        </div>
+
+        <div class="leaderboard-row">
+          <div class="lb-rank silver">2</div>
+          <div class="lb-player">
+            <div class="lb-avatar"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=70" alt="Player" loading="lazy" /></div>
+            <div><div class="lb-name">NightBloom</div><div class="lb-handle">@nightbloom</div></div>
+          </div>
+          <div class="lb-score">95,110</div>
+          <div class="lb-kd" style="color:var(--neon-green);">5.92</div>
+          <div class="lb-wins">792 W</div>
+        </div>
+
+        <div class="leaderboard-row">
+          <div class="lb-rank bronze">3</div>
+          <div class="lb-player">
+            <div class="lb-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=70" alt="Player" loading="lazy" /></div>
+            <div><div class="lb-name">VoidRunner</div><div class="lb-handle">@voidrunner</div></div>
+          </div>
+          <div class="lb-score">91,880</div>
+          <div class="lb-kd">5.41</div>
+          <div class="lb-wins">741 W</div>
+        </div>
+
+        <div class="leaderboard-row">
+          <div class="lb-rank other">4</div>
+          <div class="lb-player">
+            <div class="lb-avatar"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=80&q=70" alt="Player" loading="lazy" /></div>
+            <div><div class="lb-name">StarFlare</div><div class="lb-handle">@starflare</div></div>
+          </div>
+          <div class="lb-score">88,340</div>
+          <div class="lb-kd">4.97</div>
+          <div class="lb-wins">698 W</div>
+        </div>
+
+        <div class="leaderboard-row">
+          <div class="lb-rank other">5</div>
+          <div class="lb-player">
+            <div class="lb-avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&q=70" alt="Player" loading="lazy" /></div>
+            <div><div class="lb-name">IronSight</div><div class="lb-handle">@ironsight</div></div>
+          </div>
+          <div class="lb-score">84,900</div>
+          <div class="lb-kd">4.52</div>
+          <div class="lb-wins">662 W</div>
+        </div>
+
+        <div class="leaderboard-row">
+          <div class="lb-rank other">6</div>
+          <div class="lb-player">
+            <div class="lb-avatar"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=80&q=70" alt="Player" loading="lazy" /></div>
+            <div><div class="lb-name">CyberQueen</div><div class="lb-handle">@cyberqueen</div></div>
+          </div>
+          <div class="lb-score">82,150</div>
+          <div class="lb-kd">4.31</div>
+          <div class="lb-wins">631 W</div>
+        </div>
+
+        <div class="leaderboard-row">
+          <div class="lb-rank other">7</div>
+          <div class="lb-player">
+            <div class="lb-avatar"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=70" alt="Player" loading="lazy" /></div>
+            <div><div class="lb-name">DarkMatter</div><div class="lb-handle">@darkmatter</div></div>
+          </div>
+          <div class="lb-score">79,600</div>
+          <div class="lb-kd">4.10</div>
+          <div class="lb-wins">608 W</div>
+        </div>
+
+        <div class="leaderboard-row">
+          <div class="lb-rank other">8</div>
+          <div class="lb-player">
+            <div class="lb-avatar"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=80&q=70" alt="Player" loading="lazy" /></div>
+            <div><div class="lb-name">NexusKing</div><div class="lb-handle">@nexusking</div></div>
+          </div>
+          <div class="lb-score">77,240</div>
+          <div class="lb-kd">3.88</div>
+          <div class="lb-wins">581 W</div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:2rem;" class="reveal">
+        <a href="#" class="btn btn-outline">View Full Rankings →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid container">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="text-decoration:none;"><span class="logo-icon"></span>NEX<span>US</span></a>
+        <p>The universe's premier gaming platform.</p>
+        <div class="social-row" style="margin-top:1.5rem;"><a href="#" class="social-btn">𝕏</a><a href="#" class="social-btn">💬</a><a href="#" class="social-btn">▶</a></div>
+      </div>
+      <div class="footer-col"><h5>Games</h5><ul><li><a href="games.html">All Games</a></li><li><a href="games.html">New Releases</a></li></ul></div>
+      <div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About Us</a></li><li><a href="community.html">Community</a></li></ul></div>
+      <div class="footer-col"><h5>Support</h5><ul><li><a href="contact.html">Contact Us</a></li><li><a href="#">Help Center</a></li></ul></div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2025 Nexus Gaming Studios. All rights reserved.</p>
+      <p style="font-family:var(--font-mono);font-size:0.78rem;color:var(--muted);">v4.2.0 // SEASON IV</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

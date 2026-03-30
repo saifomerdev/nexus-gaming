@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS GAMING — Games</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+  <canvas id="particle-canvas"></canvas>
+  <button id="scroll-top" aria-label="Scroll to top">↑</button>
+  <div id="lightbox"><button id="lightbox-close">✕</button><img id="lightbox-img" src="" alt="" /></div>
+
+  <!-- ══════════════════ NAVBAR ══════════════════ -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon"></span>NEX<span>US</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="games.html" class="active">Games</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="games.html" class="nav-cta">Play Now</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- ══════════════════ PAGE HERO ══════════════════ -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <span class="section-label reveal">// Game Library</span>
+      <h1 class="reveal reveal-delay-1">Explore Our <span class="gradient-text">Universe</span></h1>
+      <p class="reveal reveal-delay-2">48 immersive titles. Infinite possibilities. Find your next obsession.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════ GAMES GRID ══════════════════ -->
+  <section class="section" style="background:var(--deep);">
+    <div class="container">
+
+      <!-- Filter Bar -->
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All Games</button>
+        <button class="filter-btn" data-filter="action-rpg">Action RPG</button>
+        <button class="filter-btn" data-filter="shooter">Shooter</button>
+        <button class="filter-btn" data-filter="space">Space</button>
+        <button class="filter-btn" data-filter="racing">Racing</button>
+        <button class="filter-btn" data-filter="strategy">Strategy</button>
+        <button class="filter-btn" data-filter="horror">Horror</button>
+      </div>
+
+      <div class="games-full-grid">
+
+        <article class="game-card reveal reveal-delay-1" data-genre="action-rpg">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img">
+              <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&q=80" alt="Nexus Prime" loading="lazy" />
+              <div class="game-card-overlay"><span class="btn btn-primary" style="font-size:0.72rem;padding:0.5rem 1.2rem;">Play Now</span></div>
+            </div>
+            <div class="game-card-body">
+              <div class="game-genre">Action RPG</div>
+              <h3>Nexus Prime</h3>
+              <p>Battle through fractured dimensions in this epic open-world action RPG with 200+ hours of content.</p>
+            </div>
+            <div class="game-card-footer">
+              <span class="game-rating">★ 4.9</span>
+              <span class="game-tag tag-hot">🔥 HOT</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card reveal reveal-delay-2" data-genre="shooter">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img">
+              <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=600&q=80" alt="Shadow Protocol" loading="lazy" />
+              <div class="game-card-overlay"><span class="btn btn-primary" style="font-size:0.72rem;padding:0.5rem 1.2rem;">Play Now</span></div>
+            </div>
+            <div class="game-card-body">
+              <div class="game-genre">Tactical Shooter</div>
+              <h3>Shadow Protocol</h3>
+              <p>Infiltrate enemy compounds. Every bullet counts in this cinematic tactical experience.</p>
+            </div>
+            <div class="game-card-footer">
+              <span class="game-rating">★ 4.7</span>
+              <span class="game-tag tag-new">✦ NEW</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card reveal reveal-delay-3" data-genre="space">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img">
+              <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=600&q=80" alt="Void Ascendant" loading="lazy" />
+              <div class="game-card-overlay"><span class="btn btn-primary" style="font-size:0.72rem;padding:0.5rem 1.2rem;">Play Now</span></div>
+            </div>
+            <div class="game-card-body">
+              <div class="game-genre">Space Exploration</div>
+              <h3>Void Ascendant</h3>
+              <p>Forge alliances and conquer galaxies in this grand-scale space opera with procedural worlds.</p>
+            </div>
+            <div class="game-card-footer">
+              <span class="game-rating">★ 4.8</span>
+              <span class="game-tag tag-top">👑 TOP RATED</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card reveal reveal-delay-1" data-genre="racing">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img">
+              <img src="https://images.unsplash.com/photo-1616588589676-62b3bd4ff6d2?w=600&q=80" alt="Cyber Drift" loading="lazy" />
+              <div class="game-card-overlay"><span class="btn btn-primary" style="font-size:0.72rem;padding:0.5rem 1.2rem;">Play Now</span></div>
+            </div>
+            <div class="game-card-body">
+              <div class="game-genre">Racing / Cyberpunk</div>
+              <h3>Cyber Drift</h3>
+              <p>Neon-soaked street racing through a dystopian megacity at breakneck speed.</p>
+            </div>
+            <div class="game-card-footer">
+              <span class="game-rating">★ 4.6</span>
+              <span class="game-tag tag-hot">🔥 HOT</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card reveal reveal-delay-2" data-genre="horror">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img">
+              <img src="https://images.unsplash.com/photo-1614854262318-831574f15f1f?w=600&q=80" alt="Eclipse Horror" loading="lazy" />
+              <div class="game-card-overlay"><span class="btn btn-primary" style="font-size:0.72rem;padding:0.5rem 1.2rem;">Play Now</span></div>
+            </div>
+            <div class="game-card-body">
+              <div class="game-genre">Survival Horror</div>
+              <h3>Eclipse</h3>
+              <p>Survive the darkness. A relentless atmospheric horror that will break your sanity.</p>
+            </div>
+            <div class="game-card-footer">
+              <span class="game-rating">★ 4.5</span>
+              <span class="game-tag tag-new">✦ NEW</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card reveal reveal-delay-3" data-genre="strategy">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img">
+              <img src="https://images.unsplash.com/photo-1630163276808-e2d54feecf1c?w=600&q=80" alt="Iron Dominion" loading="lazy" />
+              <div class="game-card-overlay"><span class="btn btn-primary" style="font-size:0.72rem;padding:0.5rem 1.2rem;">Play Now</span></div>
+            </div>
+            <div class="game-card-body">
+              <div class="game-genre">Real-Time Strategy</div>
+              <h3>Iron Dominion</h3>
+              <p>Command vast armies and reshape civilization in this deep real-time strategy epic.</p>
+            </div>
+            <div class="game-card-footer">
+              <span class="game-rating">★ 4.7</span>
+              <span class="game-tag tag-top">👑 TOP RATED</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card reveal reveal-delay-1" data-genre="action-rpg">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img">
+              <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=600&q=80" alt="Phantom Blade" loading="lazy" />
+              <div class="game-card-overlay"><span class="btn btn-primary" style="font-size:0.72rem;padding:0.5rem 1.2rem;">Play Now</span></div>
+            </div>
+            <div class="game-card-body">
+              <div class="game-genre">Action RPG</div>
+              <h3>Phantom Blade</h3>
+              <p>Wield supernatural powers in this fast-paced hack-and-slash through ancient ruins.</p>
+            </div>
+            <div class="game-card-footer">
+              <span class="game-rating">★ 4.4</span>
+              <span class="game-tag tag-hot">🔥 HOT</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card reveal reveal-delay-2" data-genre="space">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img">
+              <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&q=80" alt="Stellar Command" loading="lazy" />
+              <div class="game-card-overlay"><span class="btn btn-primary" style="font-size:0.72rem;padding:0.5rem 1.2rem;">Play Now</span></div>
+            </div>
+            <div class="game-card-body">
+              <div class="game-genre">Space Combat</div>
+              <h3>Stellar Command</h3>
+              <p>Command a fleet of capital ships in breathtaking deep space combat.</p>
+            </div>
+            <div class="game-card-footer">
+              <span class="game-rating">★ 4.3</span>
+              <span class="game-tag tag-new">✦ NEW</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="game-card reveal reveal-delay-3" data-genre="shooter">
+          <a href="game-details.html" style="text-decoration:none;color:inherit;">
+            <div class="game-card-img">
+              <img src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=600&q=80" alt="Overwatch Zero" loading="lazy" />
+              <div class="game-card-overlay"><span class="btn btn-primary" style="font-size:0.72rem;padding:0.5rem 1.2rem;">Play Now</span></div>
+            </div>
+            <div class="game-card-body">
+              <div class="game-genre">Hero Shooter</div>
+              <h3>Overwatch Zero</h3>
+              <p>Choose your legend from 60+ unique heroes and clash in 5v5 tactical warfare.</p>
+            </div>
+            <div class="game-card-footer">
+              <span class="game-rating">★ 4.8</span>
+              <span class="game-tag tag-top">👑 TOP RATED</span>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (same as index) -->
+  <footer>
+    <div class="footer-grid container">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="text-decoration:none;"><span class="logo-icon"></span>NEX<span>US</span></a>
+        <p>The universe's premier gaming platform. Where legends are made and champions are born.</p>
+        <div class="social-row" style="margin-top:1.5rem;">
+          <a href="#" class="social-btn">𝕏</a><a href="#" class="social-btn">💬</a>
+          <a href="#" class="social-btn">▶</a><a href="#" class="social-btn">📺</a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Games</h5><ul><li><a href="games.html">All Games</a></li><li><a href="games.html">New Releases</a></li><li><a href="games.html">Top Rated</a></li></ul></div>
+      <div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About Us</a></li><li><a href="community.html">Community</a></li><li><a href="contact.html">Careers</a></li></ul></div>
+      <div class="footer-col"><h5>Support</h5><ul><li><a href="contact.html">Contact Us</a></li><li><a href="#">Help Center</a></li><li><a href="#">Privacy</a></li></ul></div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2025 Nexus Gaming Studios. All rights reserved.</p>
+      <p style="font-family:var(--font-mono);font-size:0.78rem;color:var(--muted);">v4.2.0 // SEASON IV</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

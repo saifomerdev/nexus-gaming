@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS GAMING — About Us</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Additional about page styles */
+    .about-section { padding: 9rem 5% 5rem; position:relative;z-index:1; }
+    .mission-strip {
+      background: linear-gradient(135deg, rgba(139,44,245,0.15), rgba(0,212,255,0.08));
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 5rem 5%;
+      position: relative; z-index: 1;
+    }
+    .stats-banner {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      max-width: 1280px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .stat-banner-item { padding: 1.5rem; }
+    .stat-banner-num {
+      font-family: var(--font-display);
+      font-size: 2.8rem;
+      font-weight: 900;
+      margin-bottom: 0.4rem;
+    }
+    .stat-banner-label { font-size: 0.9rem; color: var(--muted); }
+    @media(max-width:768px) {
+      .stats-banner { grid-template-columns: 1fr 1fr; }
+    }
+    @media(max-width:480px) {
+      .stats-banner { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+  <canvas id="particle-canvas"></canvas>
+  <button id="scroll-top">↑</button>
+  <div id="lightbox"><button id="lightbox-close">✕</button><img id="lightbox-img" src="" alt="" /></div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="nav-logo"><span class="logo-icon"></span>NEX<span>US</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="games.html" class="nav-cta">Play Now</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <span class="section-label reveal">// Our Story</span>
+      <h1 class="reveal reveal-delay-1">Forged in <span class="gradient-text">Passion</span></h1>
+      <p class="reveal reveal-delay-2">A team of visionaries, engineers, and artists on a mission to redefine gaming forever.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════ ABOUT SPLIT ══════════════════ -->
+  <section class="about-section">
+    <div class="container">
+      <div class="about-split">
+        <!-- Left: Image -->
+        <div class="reveal-left">
+          <div class="about-image-frame">
+            <img src="https://images.unsplash.com/photo-1593640495253-23196b27a87f?w=800&q=80" alt="Nexus Studio Team" loading="lazy" />
+            <div class="about-accent"></div>
+            <div class="about-accent-2"></div>
+          </div>
+        </div>
+
+        <!-- Right: Text -->
+        <div class="about-text reveal-right">
+          <span class="section-label">// Studio Info</span>
+          <h2 style="margin-bottom:1.2rem;">We Are <span class="gradient-text">Nexus Studios</span></h2>
+          <p>
+            Founded in 2017 by a group of industry veterans from leading AAA studios, Nexus Gaming was born from a single conviction: that games should be more than entertainment — they should be transformative experiences.
+          </p>
+          <p>
+            From our headquarters in San Francisco and satellite studios in London, Tokyo, and Warsaw, our 800+ person team pushes the boundaries of what's technically and artistically possible in interactive entertainment.
+          </p>
+
+          <div class="vision-block">
+            <p>"To create worlds so compelling, players forget they're playing — and experience something genuinely profound."</p>
+          </div>
+
+          <p>
+            Every game we ship begins with a bold question: what if? What if physics worked differently? What if narrative choices had truly lasting consequences? What if a game could make you cry, laugh, rage, and wonder — sometimes all at once?
+          </p>
+
+          <div style="display:flex;gap:1rem;margin-top:2rem;flex-wrap:wrap;">
+            <a href="games.html" class="btn btn-primary">Explore Our Games</a>
+            <a href="contact.html" class="btn btn-outline">Join the Team</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ STATS BANNER ══════════════════ -->
+  <div class="mission-strip">
+    <div class="stats-banner">
+      <div class="stat-banner-item reveal reveal-delay-1">
+        <div class="stat-banner-num gradient-text" data-count="800" data-suffix="+">0</div>
+        <div class="stat-banner-label">Team Members</div>
+      </div>
+      <div class="stat-banner-item reveal reveal-delay-2">
+        <div class="stat-banner-num" style="color:var(--purple);" data-count="48" data-suffix="">0</div>
+        <div class="stat-banner-label">Games Published</div>
+      </div>
+      <div class="stat-banner-item reveal reveal-delay-3">
+        <div class="stat-banner-num" style="color:var(--pink);" data-count="2" data-suffix="M+">0</div>
+        <div class="stat-banner-label">Active Players</div>
+      </div>
+      <div class="stat-banner-item reveal reveal-delay-4">
+        <div class="stat-banner-num" style="color:var(--gold);" data-count="127" data-suffix="">0</div>
+        <div class="stat-banner-label">Industry Awards</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════ VISION — ALTERNATE SPLIT ══════════════════ -->
+  <section class="section" style="background:var(--deep);">
+    <div class="container">
+      <div class="about-split" style="direction:rtl;">
+        <!-- Right becomes Left visually via rtl direction trick -->
+        <div class="reveal-left" style="direction:ltr;">
+          <div class="about-image-frame" style="aspect-ratio:16/10;">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80" alt="Technology" loading="lazy" />
+            <div class="about-accent"></div>
+          </div>
+        </div>
+        <div class="about-text reveal-right" style="direction:ltr;">
+          <span class="section-label">// Our Vision</span>
+          <h2 style="margin-bottom:1.2rem;">Technology Meets <span class="gradient-text">Art</span></h2>
+          <p>
+            We believe the gap between what games look like and what they can feel like has never been more exciting to close. Our proprietary Nexus Engine delivers physically accurate rendering, neural animation systems, and simulation-quality AI in real time.
+          </p>
+          <p>
+            Beyond the technical, we invest deeply in craft — in storytelling, in sound design, in the micro-moments that make a game feel alive. We partner with Oscar-winning composers, BAFTA-winning writers, and world-class artists to ensure every detail is deliberate.
+          </p>
+          <ul class="features-list" style="margin-top:1.5rem;">
+            <li>Proprietary Nexus Engine — 4K / 144fps native</li>
+            <li>AI-driven NPC behavior and dialogue</li>
+            <li>Spatially accurate 3D audio system</li>
+            <li>Industry-leading accessibility features</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ ACHIEVEMENTS ══════════════════ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-label reveal">// Recognition</span>
+        <h2 class="section-title reveal reveal-delay-1">Our <span class="gradient-text">Achievements</span></h2>
+        <p class="section-sub reveal reveal-delay-2">Eight years of relentless pursuit of excellence, recognized by the industry's most prestigious institutions.</p>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal reveal-delay-1">
+          <div class="achievement-icon">🏆</div>
+          <h4>Game of the Year — 2024</h4>
+          <p>The Game Awards, BAFTA, GDC — Nexus Prime swept every major category.</p>
+        </div>
+        <div class="achievement-card reveal reveal-delay-2">
+          <div class="achievement-icon">⚡</div>
+          <h4>Best Technical Achievement</h4>
+          <p>IGF awarded our Nexus Engine the grand prize for graphics innovation.</p>
+        </div>
+        <div class="achievement-card reveal reveal-delay-3">
+          <div class="achievement-icon">🌍</div>
+          <h4>200M Players Reached</h4>
+          <p>Our games have been played in 190+ countries across every continent.</p>
+        </div>
+        <div class="achievement-card reveal reveal-delay-4">
+          <div class="achievement-icon">🎵</div>
+          <h4>Best Audio Design — 2023</h4>
+          <p>Shadow Protocol's adaptive soundtrack set a new standard for game audio.</p>
+        </div>
+        <div class="achievement-card reveal reveal-delay-1">
+          <div class="achievement-icon">♿</div>
+          <h4>Accessibility Excellence</h4>
+          <p>AbleGamers Foundation recognized our commitment to inclusive design.</p>
+        </div>
+        <div class="achievement-card reveal reveal-delay-2">
+          <div class="achievement-icon">💎</div>
+          <h4>$500M Franchise Revenue</h4>
+          <p>The Nexus Prime franchise became one of gaming's most successful IPs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ TEAM ══════════════════ -->
+  <section class="section" style="background:var(--deep);">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="section-label reveal">// The People</span>
+        <h2 class="section-title reveal reveal-delay-1">Meet the <span class="gradient-text">Legends</span></h2>
+        <p class="section-sub reveal reveal-delay-2">The brilliant minds behind the worlds you love.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=70" alt="Marcus Chen" loading="lazy" /></div>
+          <div class="team-info">
+            <h4>Marcus Chen</h4>
+            <div class="team-role">// CEO & Creative Director</div>
+          </div>
+        </div>
+        <div class="team-card reveal reveal-delay-2">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=70" alt="Ava Rodriguez" loading="lazy" /></div>
+          <div class="team-info">
+            <h4>Ava Rodriguez</h4>
+            <div class="team-role">// Chief Technology Officer</div>
+          </div>
+        </div>
+        <div class="team-card reveal reveal-delay-3">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=70" alt="James Nakamura" loading="lazy" /></div>
+          <div class="team-info">
+            <h4>James Nakamura</h4>
+            <div class="team-role">// Art Director</div>
+          </div>
+        </div>
+        <div class="team-card reveal reveal-delay-4">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=70" alt="Leila Hassan" loading="lazy" /></div>
+          <div class="team-info">
+            <h4>Leila Hassan</h4>
+            <div class="team-role">// Lead Narrative Director</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid container">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="text-decoration:none;"><span class="logo-icon"></span>NEX<span>US</span></a>
+        <p>The universe's premier gaming platform.</p>
+        <div class="social-row" style="margin-top:1.5rem;"><a href="#" class="social-btn">𝕏</a><a href="#" class="social-btn">💬</a><a href="#" class="social-btn">▶</a></div>
+      </div>
+      <div class="footer-col"><h5>Games</h5><ul><li><a href="games.html">All Games</a></li><li><a href="games.html">New Releases</a></li></ul></div>
+      <div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About Us</a></li><li><a href="community.html">Community</a></li></ul></div>
+      <div class="footer-col"><h5>Support</h5><ul><li><a href="contact.html">Contact Us</a></li><li><a href="#">Help Center</a></li></ul></div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2025 Nexus Gaming Studios. All rights reserved.</p>
+      <p style="font-family:var(--font-mono);font-size:0.78rem;color:var(--muted);">v4.2.0 // SEASON IV</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

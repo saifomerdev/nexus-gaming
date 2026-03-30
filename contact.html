@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS GAMING — Contact Us</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+  <canvas id="particle-canvas"></canvas>
+  <button id="scroll-top">↑</button>
+  <div id="lightbox"><button id="lightbox-close">✕</button><img id="lightbox-img" src="" alt="" /></div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="nav-logo"><span class="logo-icon"></span>NEX<span>US</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="games.html" class="nav-cta">Play Now</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <span class="section-label reveal">// Get In Touch</span>
+      <h1 class="reveal reveal-delay-1">Let's <span class="gradient-text">Connect</span></h1>
+      <p class="reveal reveal-delay-2">Whether it's support, partnerships, press inquiries, or career opportunities — we want to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════ CONTACT SECTION ══════════════════ -->
+  <section class="section" style="background:var(--deep);">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- LEFT: Info -->
+        <div class="contact-info reveal-left">
+          <span class="section-label" style="margin-bottom:0.5rem;">// Contact Information</span>
+          <h2>Reach Out,<br /><span class="gradient-text">Level Up.</span></h2>
+          <p>
+            Our team responds to every message within 24 hours. For urgent support, use our live chat system in-game or visit our Help Center.
+          </p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div class="contact-item-text">
+                <div class="contact-item-label">// HEADQUARTERS</div>
+                <div class="contact-item-value">1 Nexus Plaza, San Francisco, CA 94102</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div class="contact-item-text">
+                <div class="contact-item-label">// EMAIL</div>
+                <div class="contact-item-value">hello@nexusgaming.gg</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div class="contact-item-text">
+                <div class="contact-item-label">// PHONE</div>
+                <div class="contact-item-value">+1 (415) 555-0NXS</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">⏰</div>
+              <div class="contact-item-text">
+                <div class="contact-item-label">// SUPPORT HOURS</div>
+                <div class="contact-item-value">24/7 — We Never Sleep</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social -->
+          <div class="contact-item-label" style="margin-bottom:0.8rem;">// FOLLOW US</div>
+          <div class="social-row">
+            <a href="#" class="social-btn" title="Twitter / X">𝕏</a>
+            <a href="#" class="social-btn" title="Discord">💬</a>
+            <a href="#" class="social-btn" title="YouTube">▶</a>
+            <a href="#" class="social-btn" title="Twitch">📺</a>
+            <a href="#" class="social-btn" title="Instagram">📸</a>
+            <a href="#" class="social-btn" title="LinkedIn">in</a>
+          </div>
+
+          <!-- Quick links -->
+          <div style="margin-top:2.5rem;padding:1.5rem;background:var(--card);border:1px solid var(--border);border-radius:10px;">
+            <div class="contact-item-label" style="margin-bottom:1rem;">// QUICK LINKS</div>
+            <div style="display:flex;flex-direction:column;gap:0.6rem;">
+              <a href="#" style="color:var(--muted);text-decoration:none;font-size:0.9rem;transition:var(--transition);" onmouseover="this.style.color='var(--blue)'" onmouseout="this.style.color='var(--muted)'">→ Player Support Portal</a>
+              <a href="#" style="color:var(--muted);text-decoration:none;font-size:0.9rem;transition:var(--transition);" onmouseover="this.style.color='var(--blue)'" onmouseout="this.style.color='var(--muted)'">→ Bug Report System</a>
+              <a href="#" style="color:var(--muted);text-decoration:none;font-size:0.9rem;transition:var(--transition);" onmouseover="this.style.color='var(--blue)'" onmouseout="this.style.color='var(--muted)'">→ Press & Media Kit</a>
+              <a href="#" style="color:var(--muted);text-decoration:none;font-size:0.9rem;transition:var(--transition);" onmouseover="this.style.color='var(--blue)'" onmouseout="this.style.color='var(--muted)'">→ Partner With Us</a>
+              <a href="about.html" style="color:var(--muted);text-decoration:none;font-size:0.9rem;transition:var(--transition);" onmouseover="this.style.color='var(--blue)'" onmouseout="this.style.color='var(--muted)'">→ Careers at Nexus</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Form -->
+        <div class="reveal-right">
+          <div class="contact-form">
+            <span class="section-label" style="margin-bottom:1.5rem;display:block;">// Send a Message</span>
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="fname">First Name</label>
+                  <input class="form-input" type="text" id="fname" name="fname" placeholder="Marcus" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="lname">Last Name</label>
+                  <input class="form-input" type="text" id="lname" name="lname" placeholder="Chen" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address</label>
+                <input class="form-input" type="email" id="email" name="email" placeholder="you@nexusgaming.gg" required />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="subject">Subject</label>
+                <input class="form-input" type="text" id="subject" name="subject" placeholder="e.g. Partnership Inquiry" />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="topic">Topic</label>
+                <select class="form-input" id="topic" name="topic" style="appearance:none;cursor:none;">
+                  <option value="">Select a topic...</option>
+                  <option value="support">Player Support</option>
+                  <option value="bug">Bug Report</option>
+                  <option value="press">Press / Media</option>
+                  <option value="partnership">Partnership</option>
+                  <option value="careers">Careers</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="message">Message</label>
+                <textarea class="form-textarea" id="message" name="message" placeholder="Tell us what's on your mind..." required></textarea>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1.5rem;">
+                <input type="checkbox" id="agree" name="agree" style="width:16px;height:16px;accent-color:var(--blue);cursor:none;" />
+                <label for="agree" style="font-size:0.85rem;color:var(--muted);">I agree to the Privacy Policy and Terms of Service</label>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:0.85rem;padding:1rem;">
+                ⚡ Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ MAP SECTION (visual) ══════════════════ -->
+  <section class="section" style="padding:0;position:relative;z-index:1;">
+    <div style="height:260px;background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;">
+      <!-- Stylized grid "map" -->
+      <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(0,212,255,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,0.06) 1px,transparent 1px);background-size:40px 40px;"></div>
+      <div style="position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 50% 50%,rgba(139,44,245,0.15) 0%,transparent 70%);"></div>
+      <!-- Location dots -->
+      <div style="position:relative;z-index:2;text-align:center;">
+        <div style="font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.3em;color:var(--blue);margin-bottom:0.8rem;">// GLOBAL STUDIOS</div>
+        <div style="display:flex;gap:3rem;flex-wrap:wrap;justify-content:center;">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;">
+            <div style="width:10px;height:10px;border-radius:50%;background:var(--blue);box-shadow:var(--glow-blue);animation:pulse-orb 2s infinite;"></div>
+            <span style="font-size:0.8rem;color:var(--text);">San Francisco</span>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;">
+            <div style="width:10px;height:10px;border-radius:50%;background:var(--purple);box-shadow:var(--glow-purple);animation:pulse-orb 2s infinite 0.5s;"></div>
+            <span style="font-size:0.8rem;color:var(--text);">London</span>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;">
+            <div style="width:10px;height:10px;border-radius:50%;background:var(--pink);box-shadow:var(--glow-pink);animation:pulse-orb 2s infinite 1s;"></div>
+            <span style="font-size:0.8rem;color:var(--text);">Tokyo</span>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:0.3rem;">
+            <div style="width:10px;height:10px;border-radius:50%;background:var(--neon-green);animation:pulse-orb 2s infinite 1.5s;"></div>
+            <span style="font-size:0.8rem;color:var(--text);">Warsaw</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid container">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="text-decoration:none;"><span class="logo-icon"></span>NEX<span>US</span></a>
+        <p>The universe's premier gaming platform. Where legends are made and champions are born.</p>
+        <div class="social-row" style="margin-top:1.5rem;"><a href="#" class="social-btn">𝕏</a><a href="#" class="social-btn">💬</a><a href="#" class="social-btn">▶</a><a href="#" class="social-btn">📺</a></div>
+      </div>
+      <div class="footer-col"><h5>Games</h5><ul><li><a href="games.html">All Games</a></li><li><a href="games.html">New Releases</a></li><li><a href="games.html">Top Rated</a></li></ul></div>
+      <div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About Us</a></li><li><a href="community.html">Community</a></li><li><a href="contact.html">Careers</a></li></ul></div>
+      <div class="footer-col"><h5>Support</h5><ul><li><a href="contact.html">Contact Us</a></li><li><a href="#">Help Center</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2025 Nexus Gaming Studios. All rights reserved.</p>
+      <p style="font-family:var(--font-mono);font-size:0.78rem;color:var(--muted);">v4.2.0 // SEASON IV</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
